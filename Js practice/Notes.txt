@@ -1,0 +1,22 @@
+--> The defer attribute is used in a <script> tag to delay script execution until after the HTML document has been 
+    fully parsed (but before the DOMContentLoaded event).
+
+--> Does NOT block the HTML parser.
+
+--> Script is downloaded in parallel while HTML is being parsed.
+
+--> Script executes only after the full HTML is parsed.
+
+--> Maintains order if multiple defer scripts are used.
+
+--> typeof null is object (It is  a well-known historical bug.)
+
+--> convert +null  o/p: 0 because null behave like false value and type is number
+
+--> Temporal Dead Zone :- 
+       --> The Temporal Dead Zone is the time between when a let or const variable is declared and when it is initialized.
+
+       --> During this time, accessing the variable will throw a ReferenceError.
+
+
+--> In Includes method, if value is not find in string then result is '-1'
