@@ -95,3 +95,14 @@ if (str10.length > limit) {
   res10 = str10.slice(0, limit) + "...";
 }
 console.log(res10);
+
+
+//Find maximum age with data
+const people = [
+  {name:'Alice', age:45},
+  {name:'Bob', age:67},
+  {name:'Cipher', age:23}
+]
+
+const maxAge = [...people].sort((a,b) => b.age - a.age)[0]
+console.log(maxAge)
